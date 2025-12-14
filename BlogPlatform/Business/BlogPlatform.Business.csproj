@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net6.0</TargetFramework>
+	</PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\BlogPlatform.Core\BlogPlatform.Core.csproj" />
+		<ProjectReference Include="..\BlogPlatform.Data\BlogPlatform.Data.csproj" />
+	</ItemGroup>
+</Project>
